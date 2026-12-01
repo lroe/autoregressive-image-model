@@ -22,7 +22,7 @@ capture mode.
 
 ## Render on Colab
 
-Open **`render_2k_colab.ipynb`** in Google Colab.
+Open **[`render_2k_colab.ipynb` in Google Colab](https://colab.research.google.com/github/lroe/autoregressive-image-model/blob/main/render_2k_colab.ipynb)**.
 
 1. **Drive access first** — the first executable cell mounts Google Drive. No
    Drive write happens until you approve the OAuth prompt.
