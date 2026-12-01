@@ -1,0 +1,248 @@
+VISUAL GUIDE
+NVIDIA's New AI Draws Pictures Word by Word. Is Diffusion Finished?
+Narration: 1,776 spoken words, about 9:58 at 178 words per minute.
+Timestamps are estimates from word count. Re-time them after you generate the TTS audio, because the voice's pace may differ from 178 wpm.
+
+RULES FOR EVERY SHOT
+- Pick one color for diffusion and one for autoregressive and keep them the same all video.
+- Every number on screen must match the narration word for word.
+- Label anything that is NVIDIA's own or community-posted, as the shot notes say.
+- B-roll pictures: generate your own in the official demo Space on filming day. NVIDIA's sample images are picked by its authors, so don't use them as proof of quality.
+- Screen recordings: the Hugging Face model card, the paper page (arXiv 2611.31358), and the harness README. Recheck all three on filming day.
+- Third-party images (Hugging Face, OpenAI): credit them on screen, or recreate your own version.
+- Keep on-screen text to a few words. The narration carries the detail.
+
+================================================================
+HOOK  (0:00 to 0:43)
+================================================================
+
+0:00  |  Cue: "Last week, NVIDIA put out an AI..."
+SHOW: Blank square canvas fills in tile by tile, left to right, top to bottom, and finishes as a real picture. Use your own generation from the official demo Space.
+ON SCREEN: Tile counter that passes 4,000 right as the line says "more than four thousand" (end on "4,096+ pieces").
+
+0:12  |  Cue: "That's the opposite of how Stable Diffusion..."
+SHOW: Split screen. Left: TV static clearing into a picture (the old way). Right: tiles filling in one by one (the new way).
+ON SCREEN: Three question cards, one per question: "Is the old way finished?" / "Is the new way better?" / "Run it at home?"
+NOTE: Keep these three cards. They come back in Part 5.
+
+0:23  |  Cue: "I read NVIDIA's model page and its..."
+SHOW: Screen recording: scroll the Hugging Face model card, then the paper page. Flash the number 196,560 on "pure math." Dim the results table on "catch" (don't let anyone read it yet).
+ON SCREEN: Tag 1: "A number from pure math." Tag 2: "A catch in the results table."
+
+0:38  |  Cue: "But before any of that, you need..."
+SHOW: Fast transition: the finished picture dissolves into TV static, which leads straight into Part 1.
+
+================================================================
+PART 1: THE STATIC TRICK  (0:43 to 1:47)
+================================================================
+
+0:43  |  Cue: "Picture an old TV with no signal..."
+SHOW: Full-screen TV static. A simple brush or hand icon nudges it and faint shapes start to appear. Let it breathe, no text.
+
+0:55  |  Cue: "That's diffusion. The AI starts with random..."
+SHOW: Static turns into a blurry shape, then a sharp image, with a step counter ticking up.
+ON SCREEN: "Diffusion: noise cleaned up step by step"
+
+1:01  |  Cue: "One detail here matters later. Stable Diffusion..."
+SHOW: Diagram: the full-size picture shrinks into a small compressed box, the cleanup happens inside the box, and only at the end it expands back to pixels.
+ON SCREEN: "Compressed version" and "Back to pixels (only at the end)". Source tag: "Hugging Face guide".
+
+1:12  |  Cue: "By default, Stable Diffusion uses fifty of..."
+SHOW: Big "50" with fifty tick marks filling the screen. Then the astronaut-on-a-horse comparison at 50 steps vs 15 steps. Circle the suit and the horse on the 15-step version.
+ON SCREEN: "50 steps (default)" and "15 steps: suit and horse look off". Source tag: "Hugging Face Diffusers blog".
+NOTE: Credit the Hugging Face image on screen, or recreate your own astronaut-on-a-horse comparison.
+
+1:26  |  Cue: "Stable Diffusion came out in August of..."
+SHOW: Simple timeline card with a download arrow.
+ON SCREEN: "Aug 2022: Stable Diffusion released, free to download"
+
+1:34  |  Cue: "So keep this picture in your head..."
+SHOW: A row of fifty big frame-sized rectangles, each labeled "whole image." Hold it for the beat.
+ON SCREEN: "About 50 big steps"
+NOTE: Reuse this exact visual in Part 4 for the speed comparison.
+
+1:41  |  Cue: "NVIDIA's model does the opposite. And the..."
+SHOW: The big rectangles shatter into small squares.
+ON SCREEN: "Older than you think"
+
+================================================================
+PART 2: THE OLDER IDEA COMES BACK  (1:47 to 3:12)
+================================================================
+
+1:47  |  Cue: "January, twenty twenty-one. OpenAI shows off the..."
+SHOW: Timeline card, then a text card (not a logo): "DALL-E: a GPT-3 for pictures." Optional quick screen capture of OpenAI's DALL-E page.
+ON SCREEN: "January 2021" and "12 billion parameters". Source tag: "OpenAI".
+
+1:54  |  Cue: "And here's the trick. DALL-E treated a..."
+SHOW: A photo chopped into a 32 by 32 grid (1,024 tiles). Tiles light up one by one in reading order. Next to it, a chat sentence typed word by word. Label both "tokens."
+ON SCREEN: "1,024 tokens" and "Autoregressive = each new piece depends on the pieces before it"
+
+2:12  |  Cue: "Now, look at how OpenAI picked the..."
+SHOW: Funnel animation: 512 small thumbnails go into "CLIP ranks them" and 32 come out.
+ON SCREEN: "512 to 32", then a sticky tag: "Make a lot, pick the best"
+NOTE: Keep the sticky tag's look. It comes back in Part 4.
+
+2:29  |  Cue: "Then diffusion took over the spotlight, and..."
+SHOW: Quick montage of text cards: "DALL-E 2", "DALL-E 3", "Stable Diffusion", all under a "Diffusion" label.
+
+2:34  |  Cue: "But the older idea never really died..."
+SHOW: Text card, then an animation of a picture building coarse to fine: blurry first, then sharper.
+ON SCREEN: "VAR: NeurIPS 2024 Best Paper". Small footnote: "Beat a diffusion model on ImageNet 256x256 (class-based, not text-to-image)."
+NOTE: The footnote keeps the claim honest. Don't cut it.
+
+2:50  |  Cue: "Then in March of twenty twenty-five, OpenAI..."
+SHOW: Timeline card, then a pipeline diagram: the main flow is labeled "OpenAI says: autoregressive" and a dotted box at the very end reads "diffusion step?"
+ON SCREEN: "March 2025: GPT-4o images" and "Suspected by outside researchers, not confirmed"
+NOTE: Reuse this diagram in Part 5.
+
+3:04  |  Cue: "Now NVIDIA has joined in, with a..."
+SHOW: Zoom into the model card title, then a vault door opening. The number 196,560 glows but isn't explained yet.
+ON SCREEN: "Nemotron-Labs-Image-30B-A3B"
+
+================================================================
+PART 3: WHAT NVIDIA ACTUALLY RELEASED  (3:12 to 5:58)
+================================================================
+
+3:12  |  Cue: "The model is called Nemotron Labs Image..."
+SHOW: The model name on screen, split into pieces with callouts pointing at "30B" and "A3B."
+
+3:18  |  Cue: "Thirty B means about thirty billion parameters..."
+SHOW: A grid of specialist icons (the hospital). For each new piece, only a few icons light up.
+ON SCREEN: "30B total" and "about 3B active per piece". Small footnote: "Hugging Face lists about 33B."
+
+3:43  |  Cue: "It didn't start from scratch. It began..."
+SHOW: Lineage diagram: "Nemotron 3 Nano (NVIDIA's text model)" leads into "Image model, same design." Then a "GRPO" tag.
+ON SCREEN: "Taught to speak in pictures" and "GRPO: reinforcement learning from the chatbot world"
+
+4:00  |  Cue: "A language model needs words, though. So..."
+SHOW: Diagram: pixels on one side, tokens on the other, a translator box in the middle with arrows both ways.
+ON SCREEN: "Translator (about 642M parameters)"
+
+4:08  |  Cue: "It cuts the image into little squares..."
+SHOW: A photo with a 16 by 16 pixel grid over it. One square lifts out and an arrow points to a single number between 1 and 196,560.
+ON SCREEN: "Each square = one token"
+
+4:18  |  Cue: "A single square holds seven hundred sixty-eight..."
+SHOW: One square breaks into 256 pixels with three color bars each, which collapse into a single number.
+ON SCREEN: "768 numbers become 1 choice"
+
+4:25  |  Cue: "A ten twenty-four by ten twenty-four image..."
+SHOW: A 64 by 64 grid filling in row by row, with a dice icon rolling at every step. Then two different pictures from the same prompt, side by side.
+ON SCREEN: "1024 x 1024 = 64 x 64 squares = 4,096 tokens" and "Same prompt, different picture"
+
+4:41  |  Cue: "The original DALL-E used one thousand twenty-four..."
+SHOW: Two bars side by side: the original DALL-E at 1,024 tokens, this model at 4,096. Then a size dial that stops near one megapixel.
+ON SCREEN: "4x more tokens" and "About 1 megapixel"
+
+4:51  |  Cue: "Now for the wild part. Why that..."
+SHOW: Start with 2D circles around one circle (6 touch it). Then 3D spheres (12 touch it). Then the text "24 dimensions." End on the number, then the name.
+ON SCREEN: "24 dimensions: 196,560", then "Leech lattice" and "Proved in 1979"
+
+5:13  |  Cue: "Honestly, I can't tell you how much..."
+SHOW: Hold on the 196,560 graphic and dim it slightly.
+ON SCREEN: "How much does it help? Unknown."
+
+5:18  |  Cue: "They tested the translator on about one..."
+SHOW: Results card, then a two-bar chart of the reconstruction score. Add two speed callouts.
+ON SCREEN: "About 178,000 test images". Bars: "NVIDIA 29.57" vs "Emu3.5 26.08 (PSNR, higher is better)". Callouts: "7x faster encoding" and "11x faster decoding (A100)". Badge: "NVIDIA's own numbers."
+
+5:44  |  Cue: "This part matters because the translator sets..."
+SHOW: Two versions of a detailed image (fine text or hair): one sharp, one smeared. A "ceiling" line sits above the smeared one.
+ON SCREEN: "The translator sets the ceiling"
+
+5:51  |  Cue: "So far, this all sounds like a..."
+SHOW: Slow zoom toward the results table on the model card.
+ON SCREEN: "Look closer."
+
+================================================================
+PART 4: THE CATCH  (5:58 to 8:32)
+================================================================
+
+5:58  |  Cue: "NVIDIA stacks itself up against two of..."
+SHOW: Model card table on screen. Highlight the GenEval row first (92.86 vs 89), then highlight the seven winning rows. Add name cards for the two closed models.
+ON SCREEN: "GPT Image 2" and "Nano Banana Pro". Tooltip: "GenEval: does the picture match the prompt? Objects, counts, colors." Tag: "7 of 10 rows."
+
+6:19  |  Cue: "Now, look at the column label. It..."
+SHOW: Zoom into the column header and put a red circle on it. Then zoom into the footnote.
+ON SCREEN: "Whole system, not the image model" and "Best across the setups tested"
+
+6:32  |  Cue: "That system doesn't just draw once. The..."
+SHOW: Pipeline diagram: Prompt, then Image model, then several candidates, then a Judge model that picks one, then the final image.
+ON SCREEN: "GenEval2: 31.71 to 52.56 (same image generator)". Source tag: "NVIDIA's abstract".
+
+6:49  |  Cue: "Sound familiar? It's the same make-a-lot, pick-the-best..."
+SHOW: Replay the 512 to 32 funnel and the "Make a lot, pick the best" tag from Part 2. Then a contact sheet of many photo frames with one circled.
+ON SCREEN: "The studio's result is not the camera's result"
+
+7:01  |  Cue: "So those headline numbers aren't for the..."
+SHOW: Bar chart for GenEval2: GPT Image 2 at 81.00 vs NVIDIA at 65.43. Then a scoreboard.
+ON SCREEN: "NVIDIA loses 3 of 10 rows". Stamp: "NVIDIA's own measuring, not independent testing."
+
+7:15  |  Cue: "And four of NVIDIA's seven wins have..."
+SHOW: Back to the table. Highlight the empty cells in four of the seven winning rows.
+ON SCREEN: "4 of 7 wins: only one rival listed"
+
+7:22  |  Cue: "And you can't just copy NVIDIA's setup..."
+SHOW: Diagram: boxes labeled "Planner," "Router," and "Coder" with a "you supply these" label. The coder box is greyed out.
+ON SCREEN: "Vision Code: waiting on legal clearance"
+NOTE: Check the harness repo on filming day. Its status may have changed since this was written.
+
+7:37  |  Cue: "That's catch one. Catch two is the..."
+SHOW: Big tag "Catch 1: headline numbers = whole system." Then a second tag "Catch 2: License" with a no-product icon.
+ON SCREEN: "Non-commercial: research and evaluation only"
+
+7:45  |  Cue: "Catch three is hardware. Only three billion..."
+SHOW: Memory graphic: a small "3B active" block inside a larger, fully filled "30B in memory" block. Then cards: download size, example hardware, then an RTX 4090 card with 4-bit vs uncompressed times. End on an empty slot for NVIDIA's own speed.
+ON SCREEN: "120+ GB download", "4x 80 GB H100 (an example, not a minimum)", "4-bit port: about 25 s per image", "Uncompressed: about 4 min", "NVIDIA speed per image: not listed." Footnote: "Community-posted, unverified."
+
+8:18  |  Cue: "The method needs more than four thousand..."
+SHOW: Race animation: a bar made of 4,000+ tiny steps next to a bar of 50 big steps (reuse the blocks from Part 1). Finish line with a question mark.
+ON SCREEN: "4,000+ small steps vs about 50 big steps"
+
+8:27  |  Cue: "So, is diffusion finished? Well, the answer..."
+SHOW: Title card, then a half-second beat of black.
+ON SCREEN: "Is diffusion finished?"
+
+================================================================
+PART 5: SO, IS DIFFUSION FINISHED?  (8:32 to 9:50)
+================================================================
+
+8:32  |  Cue: "No. And honestly, the question itself is..."
+SHOW: Big "No." on screen. The dividing line between "diffusion" and "autoregressive" blurs out.
+
+8:35  |  Cue: "Remember GPT four oh? OpenAI called it..."
+SHOW: Timeline: GPT-4o (March 2025) to GPT Image 2 (April 2026). A black box over the architecture, with three options floating around it.
+ON SCREEN: "Diffusion / Autoregressive / A mix?" and "OpenAI declined to say"
+NOTE: Reuse the Part 2 diagram from the GPT-4o beat.
+
+8:49  |  Cue: "So the best models may already be..."
+SHOW: The black box again, with the diffusion color and the autoregressive color overlapping inside it.
+ON SCREEN: "Hybrid? We can't see inside."
+
+8:54  |  Cue: "What NVIDIA's release does show is smaller..."
+SHOW: Diagram: one stack with "vLLM serving" and "reinforcement learning" feeding two outputs, "Words" and "Pictures."
+ON SCREEN: "One toolkit for both"
+
+9:12  |  Cue: "Whether it beats diffusion on speed, or..."
+SHOW: Three warning cards appear one at a time. Back it with a screen recording of the model card's limitations text.
+ON SCREEN: "Speed: unknown", "License: limits what gets built", "NVIDIA's own warning: anatomy, object counts, text in images"
+
+9:28  |  Cue: "Back to my other two questions. Is..."
+SHOW: The three question cards from the hook return. The last two flip over to show answers.
+ON SCREEN: "Better? Not proven outside NVIDIA's tests." and "At home? Yes, with enough memory, for research only."
+
+9:40  |  Cue: "That could change if someone runs independent..."
+SHOW: Three small icons appear one by one.
+ON SCREEN: "Independent tests", "Official speed number", "License opens up"
+
+9:47  |  Cue: "So no, diffusion isn't finished. It just..."
+SHOW: The first card from the hook flips to "No." Then the diffusion panel and the autoregressive panel sit side by side in one frame.
+ON SCREEN: "Diffusion isn't finished. It just has company now."
+
+================================================================
+CALL TO ACTION  (9:50 to 9:58)
+================================================================
+
+9:50  |  Cue: "That's where I landed after checking the..."
+SHOW: Close the loop with the opening visual: the blank square fills in to a finished picture. Subscribe button animation over it. Hold a clean frame for the last three seconds.
+ON SCREEN: "Subscribe"

@@ -1,0 +1,12 @@
+review/
+tools/
+audio/voice_norm.wav
+audio/_*.wav
+assets/audio/bgm_prepared/
+assets/audio/sfx_24k/
+node_modules/
+package-lock.json
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+skill.md

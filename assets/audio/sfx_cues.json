@@ -1,0 +1,626 @@
+[
+  {
+    "t": 0.55,
+    "sound": "whoosh_soft",
+    "peak": -27,
+    "scene": "Hook",
+    "note": "cold open into the tile grid",
+    "cat": "Transition"
+  },
+  {
+    "t": 8.01,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Hook",
+    "note": "counter locks at 4,096",
+    "cat": "Reveal"
+  },
+  {
+    "t": 15.52,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Hook",
+    "note": "question 1",
+    "cat": "UI"
+  },
+  {
+    "t": 30.47,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "Hook",
+    "note": "tag 1: pure math",
+    "cat": "Reveal"
+  },
+  {
+    "t": 31.87,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Hook",
+    "note": "tag 2: the catch",
+    "cat": "Error"
+  },
+  {
+    "t": 36.14,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Diffusion",
+    "note": "enter the old way",
+    "cat": "Transition"
+  },
+  {
+    "t": 42.82,
+    "sound": "crackle",
+    "peak": -27,
+    "scene": "Diffusion",
+    "note": "TV static",
+    "cat": "Foley"
+  },
+  {
+    "t": 53.09,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Diffusion",
+    "note": "name the method",
+    "cat": "UI"
+  },
+  {
+    "t": 56.5,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Diffusion",
+    "note": "static resolves to a clean frame",
+    "cat": "Success"
+  },
+  {
+    "t": 67.5,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "Diffusion",
+    "note": "back to pixels",
+    "cat": "Reveal"
+  },
+  {
+    "t": 78.47,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Diffusion",
+    "note": "the 15-step example",
+    "cat": "Error"
+  },
+  {
+    "t": 83.87,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Diffusion",
+    "note": "Aug 2022",
+    "cat": "UI"
+  },
+  {
+    "t": 94.25,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "Diffusion",
+    "note": "whole image each time",
+    "cat": "Reveal"
+  },
+  {
+    "t": 101.38,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "History",
+    "note": "into January 2021",
+    "cat": "Transition"
+  },
+  {
+    "t": 104.33,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "History",
+    "note": "DALL-E title",
+    "cat": "Reveal"
+  },
+  {
+    "t": 117.73,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "History",
+    "note": "1,024 tokens",
+    "cat": "UI"
+  },
+  {
+    "t": 123.49,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "History",
+    "note": "autoregressive",
+    "cat": "Reveal"
+  },
+  {
+    "t": 137.87,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "History",
+    "note": "512 to 32",
+    "cat": "Reveal"
+  },
+  {
+    "t": 151.19,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "History",
+    "note": "VAR",
+    "cat": "Reveal"
+  },
+  {
+    "t": 152.03,
+    "sound": "chime",
+    "peak": -22,
+    "scene": "History",
+    "note": "Best Paper",
+    "cat": "Success"
+  },
+  {
+    "t": 159.39,
+    "sound": "chime",
+    "peak": -22,
+    "scene": "History",
+    "note": "reported win",
+    "cat": "Success"
+  },
+  {
+    "t": 166.15,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "History",
+    "note": "GPT-4o",
+    "cat": "Reveal"
+  },
+  {
+    "t": 171.37,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "History",
+    "note": "suspected final step",
+    "cat": "Error"
+  },
+  {
+    "t": 176.02,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Model",
+    "note": "NVIDIA joins",
+    "cat": "Transition"
+  },
+  {
+    "t": 183.16,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Model",
+    "note": "model name",
+    "cat": "Reveal"
+  },
+  {
+    "t": 198.91,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Model",
+    "note": "mixture of experts",
+    "cat": "Reveal"
+  },
+  {
+    "t": 207.89,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Model",
+    "note": "Hugging Face 33B note",
+    "cat": "UI"
+  },
+  {
+    "t": 211.07,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Model",
+    "note": "lineage",
+    "cat": "Reveal"
+  },
+  {
+    "t": 221.75,
+    "sound": "latch",
+    "peak": -22,
+    "scene": "Model",
+    "note": "GRPO",
+    "cat": "UI"
+  },
+  {
+    "t": 223.19,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Model",
+    "note": "prompt win",
+    "cat": "Success"
+  },
+  {
+    "t": 227.69,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Model",
+    "note": "translator",
+    "cat": "Reveal"
+  },
+  {
+    "t": 233.98,
+    "sound": "whoosh_soft",
+    "peak": -23,
+    "scene": "Tokens",
+    "note": "into the patch grid",
+    "cat": "Transition"
+  },
+  {
+    "t": 238.73,
+    "sound": "pop",
+    "peak": -24,
+    "scene": "Tokens",
+    "note": "one token",
+    "cat": "UI"
+  },
+  {
+    "t": 240.82,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Tokens",
+    "note": "196,560 options",
+    "cat": "Reveal"
+  },
+  {
+    "t": 249.61,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Tokens",
+    "note": "one choice",
+    "cat": "Success"
+  },
+  {
+    "t": 256.42,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Tokens",
+    "note": "4,096 tokens",
+    "cat": "Reveal"
+  },
+  {
+    "t": 260.55,
+    "sound": "dice",
+    "peak": -20,
+    "scene": "Tokens",
+    "note": "roll the dice",
+    "cat": "Foley"
+  },
+  {
+    "t": 263.99,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Tokens",
+    "note": "same prompt, different picture",
+    "cat": "Success"
+  },
+  {
+    "t": 271.09,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Tokens",
+    "note": "a real limit",
+    "cat": "Error"
+  },
+  {
+    "t": 275.42,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Math",
+    "note": "into the Leech lattice",
+    "cat": "Transition"
+  },
+  {
+    "t": 277.24,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Math",
+    "note": "196,560 reveal",
+    "cat": "Reveal"
+  },
+  {
+    "t": 293.69,
+    "sound": "chime",
+    "peak": -22,
+    "scene": "Math",
+    "note": "Leech lattice",
+    "cat": "Success"
+  },
+  {
+    "t": 298.31,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Math",
+    "note": "unknown, honestly",
+    "cat": "Error"
+  },
+  {
+    "t": 301.76,
+    "sound": "whoosh_soft",
+    "peak": -24,
+    "scene": "Results",
+    "note": "into the translator results",
+    "cat": "Transition"
+  },
+  {
+    "t": 317.75,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "Results",
+    "note": "7x encoding",
+    "cat": "Reveal"
+  },
+  {
+    "t": 320.13,
+    "sound": "marimba",
+    "peak": -22,
+    "scene": "Results",
+    "note": "11x decoding",
+    "cat": "Reveal"
+  },
+  {
+    "t": 324.77,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Results",
+    "note": "source caveat",
+    "cat": "Error"
+  },
+  {
+    "t": 341.04,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Catch",
+    "note": "into the results table",
+    "cat": "Transition"
+  },
+  {
+    "t": 350.97,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Catch",
+    "note": "92.86",
+    "cat": "Reveal"
+  },
+  {
+    "t": 361.19,
+    "sound": "chime",
+    "peak": -22,
+    "scene": "Catch",
+    "note": "7 of 10",
+    "cat": "Success"
+  },
+  {
+    "t": 369.3,
+    "sound": "thud",
+    "peak": -22,
+    "scene": "Catch",
+    "note": "the column is the whole system",
+    "cat": "Error"
+  },
+  {
+    "t": 382.5,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "the chosen candidate",
+    "cat": "Success"
+  },
+  {
+    "t": 389.17,
+    "sound": "marimba",
+    "peak": -21,
+    "scene": "Catch",
+    "note": "GenEval2 52.56",
+    "cat": "Reveal"
+  },
+  {
+    "t": 401.8,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "studio pick",
+    "cat": "Success"
+  },
+  {
+    "t": 403.81,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Catch",
+    "note": "not the camera",
+    "cat": "Error"
+  },
+  {
+    "t": 415.01,
+    "sound": "thud",
+    "peak": -22,
+    "scene": "Catch",
+    "note": "loses 3 of 10",
+    "cat": "Error"
+  },
+  {
+    "t": 438.47,
+    "sound": "latch",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "Vision Code locked",
+    "cat": "UI"
+  },
+  {
+    "t": 440.31,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "legal clearance",
+    "cat": "Error"
+  },
+  {
+    "t": 442.01,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "catch 1",
+    "cat": "Error"
+  },
+  {
+    "t": 443.27,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "catch 2",
+    "cat": "Error"
+  },
+  {
+    "t": 448.57,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Catch",
+    "note": "no product",
+    "cat": "Error"
+  },
+  {
+    "t": 450.24,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Hardware",
+    "note": "into hardware",
+    "cat": "Transition"
+  },
+  {
+    "t": 458.87,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Hardware",
+    "note": "120+ GB",
+    "cat": "UI"
+  },
+  {
+    "t": 473.55,
+    "sound": "tick",
+    "peak": -24,
+    "scene": "Hardware",
+    "note": "25 s / image",
+    "cat": "UI"
+  },
+  {
+    "t": 482.17,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Hardware",
+    "note": "NVIDIA speed not listed",
+    "cat": "Error"
+  },
+  {
+    "t": 485.72,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Verdict",
+    "note": "race",
+    "cat": "Transition"
+  },
+  {
+    "t": 493.19,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Verdict",
+    "note": "the open question",
+    "cat": "Error"
+  },
+  {
+    "t": 499.75,
+    "sound": "boom",
+    "peak": -21,
+    "scene": "Verdict",
+    "note": "No.",
+    "cat": "Impact"
+  },
+  {
+    "t": 503.48,
+    "sound": "whoosh_soft",
+    "peak": -23,
+    "scene": "Verdict",
+    "note": "into the black box",
+    "cat": "Transition"
+  },
+  {
+    "t": 518.07,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Verdict",
+    "note": "OpenAI declined",
+    "cat": "Error"
+  },
+  {
+    "t": 538.79,
+    "sound": "chime",
+    "peak": -22,
+    "scene": "Verdict",
+    "note": "one toolkit",
+    "cat": "Success"
+  },
+  {
+    "t": 543.77,
+    "sound": "thud",
+    "peak": -24,
+    "scene": "Verdict",
+    "note": "speed unknown",
+    "cat": "Error"
+  },
+  {
+    "t": 547.51,
+    "sound": "latch",
+    "peak": -23,
+    "scene": "Verdict",
+    "note": "license limits",
+    "cat": "UI"
+  },
+  {
+    "t": 553.27,
+    "sound": "thud",
+    "peak": -23,
+    "scene": "Verdict",
+    "note": "NVIDIA warning",
+    "cat": "Error"
+  },
+  {
+    "t": 564.49,
+    "sound": "chime",
+    "peak": -23,
+    "scene": "Verdict",
+    "note": "yes, for research",
+    "cat": "Success"
+  },
+  {
+    "t": 575,
+    "sound": "whoosh_act",
+    "peak": -22,
+    "scene": "Close",
+    "note": "the final thesis",
+    "cat": "Transition"
+  },
+  {
+    "t": 577.55,
+    "sound": "chime",
+    "peak": -21,
+    "scene": "Close",
+    "note": "it just has company now",
+    "cat": "Success"
+  },
+  {
+    "t": 583.63,
+    "sound": "notify",
+    "peak": -23,
+    "scene": "Close",
+    "note": "subscribe",
+    "cat": "UI"
+  }
+]

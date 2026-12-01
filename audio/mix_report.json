@@ -1,0 +1,89 @@
+{
+  "duration": 585.39,
+  "cues": 78,
+  "voice": {
+    "integrated_lufs": -14.8,
+    "true_peak_db": -0.8
+  },
+  "bgm_stem": {
+    "integrated_lufs": -35.3,
+    "true_peak_db": -10.4
+  },
+  "sfx_stem": {
+    "integrated_lufs": -36.9,
+    "true_peak_db": -19.7
+  },
+  "mix": {
+    "integrated_lufs": -14.9,
+    "true_peak_db": -1.4
+  },
+  "raw_peak_before_master": 0.27,
+  "sections": [
+    {
+      "track": "warm",
+      "start": 0.0,
+      "end": 36.14,
+      "gain_db": -2.0
+    },
+    {
+      "track": "warm",
+      "start": 36.14,
+      "end": 101.38,
+      "gain_db": -4.0
+    },
+    {
+      "track": "warm",
+      "start": 101.38,
+      "end": 176.02,
+      "gain_db": -4.0
+    },
+    {
+      "track": "pulse",
+      "start": 176.02,
+      "end": 233.98,
+      "gain_db": -5.0
+    },
+    {
+      "track": "warm",
+      "start": 233.98,
+      "end": 275.42,
+      "gain_db": -4.0
+    },
+    {
+      "track": "dark",
+      "start": 275.42,
+      "end": 341.04,
+      "gain_db": -5.0
+    },
+    {
+      "track": "dark",
+      "start": 341.04,
+      "end": 450.24,
+      "gain_db": -5.0
+    },
+    {
+      "track": "pulse",
+      "start": 450.24,
+      "end": 485.72,
+      "gain_db": -5.0
+    },
+    {
+      "track": "reveal",
+      "start": 485.72,
+      "end": 523.84,
+      "gain_db": -4.0
+    },
+    {
+      "track": "warm",
+      "start": 523.84,
+      "end": 575.0,
+      "gain_db": -4.0
+    },
+    {
+      "track": "reveal",
+      "start": 575.0,
+      "end": 585.39,
+      "gain_db": -1.0
+    }
+  ]
+}

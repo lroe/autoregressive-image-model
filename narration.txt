@@ -1,0 +1,101 @@
+Last week, NVIDIA put out an AI that draws a picture the same way ChatGPT writes a sentence. One piece at a time. And it takes more than four thousand pieces to make a single image.
+ 
+That's the opposite of how Stable Diffusion and most image AIs work. So, is the old way finished? Is the new way any better? And can you actually run this thing at home?
+ 
+I read NVIDIA's model page and its paper, and I checked the numbers. Two things surprised me. One is a number inside this model that comes straight out of pure math. The other is a catch in NVIDIA's own results table that most headlines skipped.
+ 
+But before any of that, you need to see how most AI images get made.
+ 
+Picture an old TV with no signal. Just static. Now imagine an artist looking at that static and nudging it, just a little, toward a picture that matches your words. Then nudging it again. And again.
+ 
+That's diffusion. The AI starts with random noise and cleans it up, one step at a time.
+ 
+One detail here matters later. Stable Diffusion doesn't clean up the full-size picture. It works on a squeezed-down version, and only at the very end does it turn that back into pixels.
+ 
+By default, Stable Diffusion uses fifty of those steps, and every one is a full pass through the whole network. Hugging Face once showed an astronaut riding a horse at fifteen steps, and the suit and the horse both started to look off.
+ 
+Stable Diffusion came out in August of twenty twenty-two, and anyone could download it. That's a big part of why everybody built on it.
+ 
+So keep this picture in your head. About fifty big steps, each one looking at the whole image at once.
+ 
+NVIDIA's model does the opposite. And the idea behind it is a lot older than you'd think.
+ 
+January, twenty twenty-one. OpenAI shows off the very first DALL-E. In OpenAI's own words, it was a twelve-billion-parameter version of GPT three.
+ 
+And here's the trick. DALL-E treated a picture like a sentence. It chopped the image into one thousand twenty-four small pieces called tokens, and guessed them one at a time, the same way a chatbot guesses the next word. That's what autoregressive means. Every new piece depends on the pieces that came before it.
+ 
+Now, look at how OpenAI picked the pictures it showed off. It didn't show the first try. It made five hundred twelve candidates, had another model called CLIP rank them, and kept the top thirty-two. Remember that: make a lot, pick the best. It comes back in a minute.
+ 
+Then diffusion took over the spotlight, and most of the famous names ran on it.
+ 
+But the older idea never really died. In twenty twenty-four, a paper called VAR won Best Paper at NeurIPS, one of the biggest AI conferences. It drew the whole picture blurry first, then sharpened it, and its authors reported beating a diffusion model on a standard image test.
+ 
+Then in March of twenty twenty-five, OpenAI built image making into GPT four oh and described it as autoregressive. But a research team that studied its images suspected a diffusion step at the very end. Hold onto that. It matters later.
+ 
+Now NVIDIA has joined in, with a model you can actually download. So let's open it up, because there's one number inside it that's wild.
+ 
+The model is called Nemotron Labs Image, thirty B, A three B. Let's break that name down.
+ 
+Thirty B means about thirty billion parameters. Those are the numbers the AI adjusted while it was learning. A three B means only about three billion of them are working on any one piece. That's called a mixture of experts. Think of a hospital with a huge team of specialists, where only a few of them see each patient. NVIDIA rounds the name, by the way. Hugging Face lists it closer to thirty-three billion.
+ 
+It didn't start from scratch. It began as Nemotron three Nano, one of NVIDIA's text models, and kept that design. NVIDIA taught it to speak in pictures, then tuned it with a reinforcement learning method from the chatbot world, called G R P O, so it follows prompts better.
+ 
+A language model needs words, though. So NVIDIA built a translator between pixels and tokens, with about six hundred forty-two million parameters of its own.
+ 
+It cuts the image into little squares, sixteen pixels by sixteen. Each square becomes one token, picked from a list of exactly one hundred ninety-six thousand, five hundred sixty options.
+ 
+A single square holds seven hundred sixty-eight numbers. The translator squeezes all of that down into one choice from the list.
+ 
+A ten twenty-four by ten twenty-four image comes out to sixty-four rows of sixty-four squares. That's four thousand ninety-six tokens. The model writes them row by row, and it rolls the dice at every step, which is why the same prompt gives you a different picture each time.
+ 
+The original DALL-E used one thousand twenty-four tokens. This model uses four times as many. That's a real limit, and it's why the recommended sizes all stay around one megapixel.
+ 
+Now for the wild part. Why that exact number? It isn't random. It's a famous number in math. Imagine equal-sized spheres packed together in twenty-four dimensions. In that space, the most spheres that can touch a single sphere is exactly that number. Mathematicians proved it back in nineteen seventy-nine. The arrangement is called the Leech lattice, and NVIDIA built its visual vocabulary from it.
+ 
+Honestly, I can't tell you how much that choice actually helps. But here's what NVIDIA measured.
+ 
+They tested the translator on about one hundred seventy-eight thousand images. It rebuilt pictures more accurately than the translator from another autoregressive model, Emu three point five. Twenty-nine point five seven versus twenty-six point zero eight on a standard score called P S N R, where higher is better. It was also about seven times faster at encoding and eleven times faster at decoding, on an A one hundred GPU. Again, those are NVIDIA's own numbers.
+ 
+This part matters because the translator sets the ceiling. If it can't hold onto fine detail, the model can't draw it.
+ 
+So far, this all sounds like a win. Then you look closely at NVIDIA's results table, and there's a catch.
+ 
+NVIDIA stacks itself up against two of the best closed models, OpenAI's GPT Image two and Google's Nano Banana Pro. On a test called Gen Eval, NVIDIA scores ninety-two point eight six against eighty-nine. That test checks whether a picture matches the prompt: the right objects, counts, and colors. Across ten rows of the table, NVIDIA comes out on top in seven.
+ 
+Now, look at the column label. It doesn't say the name of the image model. It says Nemotron Labs Visual Creation, which is the whole system. And the footnote says each score is the best across the setups they tested.
+ 
+That system doesn't just draw once. The image model makes several candidates, and another NVIDIA model picks the best one. NVIDIA's own abstract says this kind of setup lifts one test, Gen Eval two, from thirty-one point seven one to fifty-two point five six, with the same image generator.
+ 
+Sound familiar? It's the same make-a-lot, pick-the-best move OpenAI used back in twenty twenty-one. Picture a photo studio that shoots a bunch of frames and keeps the best one. That's the studio's result, not the camera's.
+ 
+So those headline numbers aren't for the model you download. And on Gen Eval two, GPT Image two still wins, eighty-one to sixty-five point four three. NVIDIA loses three of the ten rows. All of this is NVIDIA's own measuring, not independent testing.
+ 
+And four of NVIDIA's seven wins have an empty cell for one rival, so those are wins over just one competitor.
+ 
+And you can't just copy NVIDIA's setup, either. Its guide for the full system needs other model services running too, like a planner and a visual judge, and you supply those yourself. The coding models, called Vision Code, are still waiting on legal clearance.
+ 
+That's catch one. Catch two is the license. It's non-commercial. You can download it and experiment, but you can't build a product on it.
+ 
+Catch three is hardware. Only three billion parameters are active, but all thirty billion still have to sit in memory. The full download is over one hundred twenty gigabytes. NVIDIA's example setup uses four eighty-gigabyte H one hundreds, though NVIDIA calls that an example, not a minimum. The community has already squeezed it down. One port, compressed to about four bits, reports roughly twenty-five seconds per image on an R T X forty-ninety. Uncompressed, it's closer to four minutes. And NVIDIA's own page doesn't list a per-image speed at all, so speed is the thing to watch.
+ 
+The method needs more than four thousand small steps in a row. Diffusion needs about fifty big ones. Which one wins depends on the hardware and the tricks.
+ 
+So, is diffusion finished? Well, the answer isn't as simple as yes or no.
+ 
+No. And honestly, the question itself is getting blurry.
+ 
+Remember GPT four oh? OpenAI called it autoregressive, but researchers suspected a diffusion step at the end. And when reporters asked whether GPT Image two, the model NVIDIA measures itself against, is diffusion, autoregressive, or a mix, OpenAI declined to say.
+ 
+So the best models may already be hybrids, and we can't see inside them.
+ 
+What NVIDIA's release does show is smaller, but it still matters. You can now download an image generator built like a chatbot. It runs on the same serving software chatbots use, and it was tuned with the same kind of reinforcement learning. The bet here is one family of tools for both words and pictures.
+ 
+Whether it beats diffusion on speed, or on quality for the money, we don't know yet. The license limits what people can build, so the proof will take a while. And NVIDIA's own page warns that anatomy, object counts, and text inside images can still come out wrong.
+ 
+Back to my other two questions. Is the new way better? Not proven outside NVIDIA's own tests. Can you run it at home? Yes, if you have the memory, and only for research.
+ 
+That could change if someone runs independent tests, or NVIDIA publishes an official speed number, or the license ever opens up.
+ 
+So no, diffusion isn't finished. It just has company now.
+ 
+That's where I landed after checking the numbers. If you'd like more breakdowns like this, with the catch included, hit subscribe. Thanks for watching.
